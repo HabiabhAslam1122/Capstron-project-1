@@ -1,0 +1,91 @@
+.gradient-background {
+  background: linear-gradient(300deg, #6ca0b2, #cecfdb, #c7b9b8);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.container-fluid{
+      position: relative;
+
+}
+img{
+  margin-top: 30px;
+}
+.cocoa{
+   
+    position: absolute;
+    
+    top: 500px;
+    right: 00px;
+}
+
+
+  h1{
+    
+    
+    font-family: "Lobster", cursive;
+
+    text-align: center;
+
+  padding-top: 50px;
+
+}
+
+.Heading2{
+
+    text-align: center;
+
+    padding-bottom: 300px;
+
+}
+
+
+
+pera1{
+    width: 100%;
+    text-align: center;
+    background: rgb(162, 158, 194);
+
+}
+.Heading3{
+      text-align: center;
+
+}
+.pera2{
+    width: 35%;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.skills{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    width:80%;
+    margin:50px auto;
+}
+
+.skill-card{
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.skill-card img{
+    width:150px;
+    height:150px;
+}
